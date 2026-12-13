@@ -68,7 +68,7 @@ Errors use the same shape everywhere: `{ "message": "...", "errors": { "field": 
 **Prerequisites:** Node.js 18 or newer, Git, and MongoDB running locally (default `mongodb://127.0.0.1:27017`). A MongoDB Atlas connection string also works.
 
 ```bash
-git clone https://github.com/<your-username>/application-tracker.git
+git clone https://github.com/ArnavKedia/application-tracker.git
 cd application-tracker
 npm run install:all
 ```
